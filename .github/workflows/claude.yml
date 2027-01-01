@@ -26,7 +26,7 @@ jobs:
       EFFORT: ${{ contains(github.event.comment.body, '@claude-deep') && 'high' || 'medium' }}
       LABEL: ${{ contains(github.event.comment.body, '@claude-deep') && 'Opus 5.6 (high)' || 'Sonnet 5.6 (medium)' }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 1
       - uses: anthropics/claude-code-action@v1
